@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+
+# NLP / ML (adjust versions to your environment)
+# transformers>=4.38
+# torch>=2.2
+
+# App
+streamlit>=1.32
+
+# Notebooks & viz
+jupyter>=1.0
+ipykernel>=6.29
+matplotlib>=3.8
+seaborn>=0.13
